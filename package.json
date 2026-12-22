@@ -1,0 +1,29 @@
+{
+  "name": "birken-rust-engine-v2",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Next-Gen Commercial TikTok LIVE Game Engine Template (Tauri v2 + Rust Axum + VieNeu-TTS-Rust 48kHz + React/Three.js 60FPS)",
+  "scripts": {
+    "dev:ui": "vite",
+    "build:ui": "tsc --noEmit && vite build",
+    "build:icons": "node scripts/generate-icons.mjs",
+    "test:rust": "cargo test --manifest-path src-tauri/Cargo.toml",
+    "build:exe": "npm run build:icons && npm run build:ui && cargo build --release --manifest-path src-tauri/Cargo.toml"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.173.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@types/three": "^0.173.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.1"
+  }
+}

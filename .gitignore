@@ -1,0 +1,9 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+data/
+.env
+*.pem
+.owner_master_lock
+*.log

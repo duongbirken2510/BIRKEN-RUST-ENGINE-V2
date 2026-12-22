@@ -1,0 +1,17 @@
+{
+  "appCode": "birken-rust-starter",
+  "appName": "Birken Rust LIVE Engine V2",
+  "shortTitle": "Rust LIVE Engine V2",
+  "version": "2.0.0",
+  "securityVersion": "2.0.0-rust-v72",
+  "hwidPrefix": "BRK2",
+  "defaultPort": 4050,
+  "edition": "PRO_99K",
+  "priceVnd": 99000,
+  "priceFormatted": "99.000đ",
+  "combo10PriceVnd": 680000,
+  "vipAllPriceVnd": 999000,
+  "priceUsd": "9.99",
+  "vieneuDaemonPort": 18480,
+  "vieneuReleaseVersion": "v0.2.6"
+}
